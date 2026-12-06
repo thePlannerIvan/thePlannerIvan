@@ -10,7 +10,7 @@
 <line x1="40" y1="138" x2="960" y2="138" stroke="#181818" stroke-width="1"/>
 <text x="40" y="186" font-family="Georgia,'Times New Roman','Songti SC',serif" font-size="22" font-style="italic" fill="#0B0B0B">(01)</text>
 <text x="112" y="178" font-family="'Helvetica Neue','PingFang SC','Hiragino Sans GB','Microsoft YaHei',Helvetica,Arial,sans-serif" font-size="16" font-weight="700" letter-spacing="0.2" fill="#0B0B0B">PITCH &amp; DECK</text>
-<text x="112" y="198" font-family="'Helvetica Neue','PingFang SC','Hiragino Sans GB','Microsoft YaHei',Helvetica,Arial,sans-serif" font-size="12" fill="#2E2E2E">商业提案与 PPT</text>
+<text x="112" y="198" font-family="'Helvetica Neue','PingFang SC','Hiragino Sans GB','Microsoft YaHei',Helvetica,Arial,sans-serif" font-size="12" fill="#2E2E2E">商业提案与视觉画布</text>
 <circle cx="364" cy="222" r="34" fill="none" stroke="#181818" stroke-width="1.05"/>
 <circle cx="404" cy="222" r="34" fill="none" stroke="#181818" stroke-width="1.05"/>
 <circle cx="384" cy="194.3" r="2.4" fill="#EAEAE6" stroke="#181818" stroke-width="1"/>
@@ -28,7 +28,7 @@
 <path d="M 700 162 L 714 162 L 714 182" fill="none" stroke="#5E5E59" stroke-width="1" stroke-dasharray="2.5 2.5"/>
 <circle cx="544" cy="180" r="2.4" fill="#EAEAE6" stroke="#181818" stroke-width="1"/>
 <circle cx="714" cy="182" r="2.4" fill="#EAEAE6" stroke="#181818" stroke-width="1"/>
-<text x="629" y="165" text-anchor="middle" font-family="'SFMono-Regular',Consolas,'Liberation Mono',Menlo,monospace" font-size="10" fill="#2E2E2E">+ planners-method-wiki</text>
+<text x="629" y="165" text-anchor="middle" font-family="'SFMono-Regular',Consolas,'Liberation Mono',Menlo,monospace" font-size="10" fill="#2E2E2E">+ planners-note</text>
 <circle cx="544" cy="222" r="40" fill="#111111"/>
 <text x="544" y="220" text-anchor="middle" font-family="'SFMono-Regular',Consolas,'Liberation Mono',Menlo,monospace" font-size="10.5" font-weight="700" letter-spacing="0.5" fill="#F5F5F2">STORYLINE</text>
 <text x="544" y="236" text-anchor="middle" font-family="'Helvetica Neue','PingFang SC','Hiragino Sans GB','Microsoft YaHei',Helvetica,Arial,sans-serif" font-size="10" fill="#B8B8B2">共创主线</text>
@@ -46,38 +46,29 @@
 <circle cx="770" cy="222" r="2.6" fill="#EAEAE6" stroke="#181818" stroke-width="1"/>
 <polyline points="819,218.5 824,222 819,225.5" fill="none" stroke="#181818" stroke-width="1.1"/>
 <rect x="832" y="186" width="114" height="72" fill="#111111"/>
-<text x="889" y="220" text-anchor="middle" font-family="'SFMono-Regular',Consolas,'Liberation Mono',Menlo,monospace" font-size="10.5" font-weight="700" letter-spacing="0.5" fill="#F5F5F2">SVG / PPTX</text>
-<text x="889" y="236" text-anchor="middle" font-family="'Helvetica Neue','PingFang SC','Hiragino Sans GB','Microsoft YaHei',Helvetica,Arial,sans-serif" font-size="10" fill="#B8B8B2">视觉交付</text>
-<text x="889" y="280" text-anchor="middle" font-family="'SFMono-Regular',Consolas,'Liberation Mono',Menlo,monospace" font-size="10.5" font-weight="700" fill="#0B0B0B">planners-ppt-hell</text>
-<text x="889" y="296" text-anchor="middle" font-family="'Helvetica Neue','PingFang SC','Hiragino Sans GB','Microsoft YaHei',Helvetica,Arial,sans-serif" font-size="10.5" fill="#5E5E59">SVG 工作台 · 导 PPTX</text>
+<text x="889" y="220" text-anchor="middle" font-family="'SFMono-Regular',Consolas,'Liberation Mono',Menlo,monospace" font-size="10.5" font-weight="700" letter-spacing="0.5" fill="#F5F5F2">BOARD / PPTX</text>
+<text x="889" y="236" text-anchor="middle" font-family="'Helvetica Neue','PingFang SC','Hiragino Sans GB','Microsoft YaHei',Helvetica,Arial,sans-serif" font-size="10" fill="#B8B8B2">商业视觉画布</text>
+<text x="889" y="280" text-anchor="middle" font-family="'SFMono-Regular',Consolas,'Liberation Mono',Menlo,monospace" font-size="10.5" font-weight="700" fill="#0B0B0B">planners-board</text>
+<text x="889" y="296" text-anchor="middle" font-family="'Helvetica Neue','PingFang SC','Hiragino Sans GB','Microsoft YaHei',Helvetica,Arial,sans-serif" font-size="10.5" fill="#5E5E59">SVG 画布 · 图表 · PPTX</text>
 <line x1="40" y1="318" x2="960" y2="318" stroke="#BDBDB6" stroke-width="1"/>
 <text x="40" y="366" font-family="Georgia,'Times New Roman','Songti SC',serif" font-size="22" font-style="italic" fill="#0B0B0B">(02)</text>
 <text x="112" y="358" font-family="'Helvetica Neue','PingFang SC','Hiragino Sans GB','Microsoft YaHei',Helvetica,Arial,sans-serif" font-size="16" font-weight="700" letter-spacing="0.2" fill="#0B0B0B">VIDEO LINE</text>
 <text x="112" y="378" font-family="'Helvetica Neue','PingFang SC','Hiragino Sans GB','Microsoft YaHei',Helvetica,Arial,sans-serif" font-size="12" fill="#2E2E2E">观点短视频</text>
-<circle cx="384" cy="386" r="42" fill="none" stroke="#181818" stroke-width="1" stroke-dasharray="3.5 3"/>
-<circle cx="384" cy="386" r="31" fill="none" stroke="#181818" stroke-width="1"/>
-<text x="384" y="384" text-anchor="middle" font-family="'SFMono-Regular',Consolas,'Liberation Mono',Menlo,monospace" font-size="10" font-weight="700" fill="#0B0B0B">SCRIPT</text>
-<text x="384" y="398" text-anchor="middle" font-family="'Helvetica Neue','PingFang SC','Hiragino Sans GB','Microsoft YaHei',Helvetica,Arial,sans-serif" font-size="9.5" fill="#5E5E59">选题与口播</text>
-<text x="384" y="446" text-anchor="middle" font-family="'SFMono-Regular',Consolas,'Liberation Mono',Menlo,monospace" font-size="10.5" font-weight="700" fill="#0B0B0B">video-idea-system</text>
-<text x="384" y="462" text-anchor="middle" font-family="'Helvetica Neue','PingFang SC','Hiragino Sans GB','Microsoft YaHei',Helvetica,Arial,sans-serif" font-size="10.5" fill="#5E5E59">52 技法发散 · 念稿审阅</text>
-<line x1="434" y1="386" x2="520" y2="386" stroke="#181818" stroke-width="1"/>
-<circle cx="434" cy="386" r="2.6" fill="#EAEAE6" stroke="#181818" stroke-width="1"/>
-<polyline points="515,382.5 520,386 515,389.5" fill="none" stroke="#181818" stroke-width="1.1"/>
-<rect x="528" y="350" width="112" height="72" fill="none" stroke="#181818" stroke-width="1"/>
-<line x1="528" y1="350" x2="538" y2="360" stroke="#5E5E59" stroke-width="0.9"/>
-<line x1="640" y1="422" x2="630" y2="412" stroke="#5E5E59" stroke-width="0.9"/>
-<text x="584" y="384" text-anchor="middle" font-family="'SFMono-Regular',Consolas,'Liberation Mono',Menlo,monospace" font-size="10.5" font-weight="700" fill="#0B0B0B">KEYFRAMES</text>
-<text x="584" y="400" text-anchor="middle" font-family="'Helvetica Neue','PingFang SC','Hiragino Sans GB','Microsoft YaHei',Helvetica,Arial,sans-serif" font-size="10" fill="#5E5E59">静态画面 SVG</text>
-<text x="584" y="446" text-anchor="middle" font-family="'SFMono-Regular',Consolas,'Liberation Mono',Menlo,monospace" font-size="10.5" font-weight="700" fill="#0B0B0B">planners-ppt-hell</text>
-<text x="584" y="462" text-anchor="middle" font-family="'Helvetica Neue','PingFang SC','Hiragino Sans GB','Microsoft YaHei',Helvetica,Arial,sans-serif" font-size="10.5" fill="#5E5E59">输出风格静帧</text>
-<line x1="648" y1="386" x2="736" y2="386" stroke="#181818" stroke-width="1"/>
-<circle cx="648" cy="386" r="2.6" fill="#EAEAE6" stroke="#181818" stroke-width="1"/>
-<polyline points="731,382.5 736,386 731,389.5" fill="none" stroke="#181818" stroke-width="1.1"/>
-<rect x="744" y="350" width="128" height="72" fill="#111111"/>
-<text x="808" y="384" text-anchor="middle" font-family="'SFMono-Regular',Consolas,'Liberation Mono',Menlo,monospace" font-size="10.5" font-weight="700" letter-spacing="0.5" fill="#F5F5F2">FINAL CUT</text>
-<text x="808" y="400" text-anchor="middle" font-family="'Helvetica Neue','PingFang SC','Hiragino Sans GB','Microsoft YaHei',Helvetica,Arial,sans-serif" font-size="10" fill="#B8B8B2">合成交付</text>
-<text x="808" y="446" text-anchor="middle" font-family="'SFMono-Regular',Consolas,'Liberation Mono',Menlo,monospace" font-size="10.5" font-weight="700" fill="#0B0B0B">video-craft</text>
-<text x="808" y="462" text-anchor="middle" font-family="'Helvetica Neue','PingFang SC','Hiragino Sans GB','Microsoft YaHei',Helvetica,Arial,sans-serif" font-size="10.5" fill="#5E5E59">实测对轨 · 轻动效 · 字幕</text>
+<rect x="415" y="350" width="140" height="72" fill="none" stroke="#181818" stroke-width="1"/>
+<line x1="415" y1="350" x2="425" y2="360" stroke="#5E5E59" stroke-width="0.9"/>
+<line x1="555" y1="422" x2="545" y2="412" stroke="#5E5E59" stroke-width="0.9"/>
+<text x="485" y="384" text-anchor="middle" font-family="'SFMono-Regular',Consolas,'Liberation Mono',Menlo,monospace" font-size="10.5" font-weight="700" fill="#0B0B0B">KEYFRAMES</text>
+<text x="485" y="400" text-anchor="middle" font-family="'Helvetica Neue','PingFang SC','Hiragino Sans GB','Microsoft YaHei',Helvetica,Arial,sans-serif" font-size="10" fill="#5E5E59">静态画面 SVG</text>
+<text x="485" y="446" text-anchor="middle" font-family="'SFMono-Regular',Consolas,'Liberation Mono',Menlo,monospace" font-size="10.5" font-weight="700" fill="#0B0B0B">planners-board</text>
+<text x="485" y="462" text-anchor="middle" font-family="'Helvetica Neue','PingFang SC','Hiragino Sans GB','Microsoft YaHei',Helvetica,Arial,sans-serif" font-size="10.5" fill="#5E5E59">输出风格静帧</text>
+<line x1="565" y1="386" x2="675" y2="386" stroke="#181818" stroke-width="1"/>
+<circle cx="565" cy="386" r="2.6" fill="#EAEAE6" stroke="#181818" stroke-width="1"/>
+<polyline points="670,382.5 675,386 670,389.5" fill="none" stroke="#181818" stroke-width="1.1"/>
+<rect x="685" y="350" width="152" height="72" fill="#111111"/>
+<text x="761" y="384" text-anchor="middle" font-family="'SFMono-Regular',Consolas,'Liberation Mono',Menlo,monospace" font-size="10.5" font-weight="700" letter-spacing="0.5" fill="#F5F5F2">FINAL CUT</text>
+<text x="761" y="400" text-anchor="middle" font-family="'Helvetica Neue','PingFang SC','Hiragino Sans GB','Microsoft YaHei',Helvetica,Arial,sans-serif" font-size="10" fill="#B8B8B2">合成交付</text>
+<text x="761" y="446" text-anchor="middle" font-family="'SFMono-Regular',Consolas,'Liberation Mono',Menlo,monospace" font-size="10.5" font-weight="700" fill="#0B0B0B">video-craft</text>
+<text x="761" y="462" text-anchor="middle" font-family="'Helvetica Neue','PingFang SC','Hiragino Sans GB','Microsoft YaHei',Helvetica,Arial,sans-serif" font-size="10.5" fill="#5E5E59">剪口播 · 轻动效 · 字幕</text>
 <line x1="40" y1="484" x2="960" y2="484" stroke="#BDBDB6" stroke-width="1"/>
 <text x="40" y="530" font-family="Georgia,'Times New Roman','Songti SC',serif" font-size="22" font-style="italic" fill="#0B0B0B">(03)</text>
 <text x="112" y="522" font-family="'Helvetica Neue','PingFang SC','Hiragino Sans GB','Microsoft YaHei',Helvetica,Arial,sans-serif" font-size="16" font-weight="700" letter-spacing="0.2" fill="#0B0B0B">CRAFT TOOLS</text>
