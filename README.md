@@ -75,9 +75,10 @@ AI 看起来像程序员的专属领域。工程师早已在用 Agent 和工作�
   > `使用 $planners-bypage 读取 .planners/storyline.md，写成逐页稿 by-page.md，跑完独立事实核查后再开 Planners-note 给我审阅。`
 - **把逐页稿或资料做成商业视觉画布 / 导出可编辑 PPTX**：
   > `使用 $planners-board 基于 .planners/by-page.md 制作商业提案画布，并在工作台打开让我直改和换肤。`
-- **长文校对 / 高摩擦拆业务卡点**：
+- **长文校对 / 高摩擦拆业务卡点 / 沉淀私有方法图谱**：
   > `使用 $editor 帮我对这份中文稿做三层校对，把红绿修订推到 Planners-note 让我逐条点选。`
   > `使用 $sparkling 带我用证据对撞拆解这份业务材料，给出一页纸战略结论。`
+  > `使用 $planners-methods 初始化并绑定我的个人工作方法知识包，扫描历史项目目录蒸馏初版活方法页并编译离线阅读页给我审阅。`
 
 ---
 
@@ -105,11 +106,12 @@ AI 看起来像程序员的专属领域。工程师早已在用 Agent 和工作�
 
 ## 2. Craft Tools · 随时可单拔的手艺小工具
 
-不用开整套工程，随时拉一个起来就能帮具体工作提速（其中 `planners-note`、`sparkling`、`storytelling`、`slide-copy` 在跑上方产线时也会自然协同）：
+不用开整套工程，随时拉一个起来就能帮具体工作提速（其中 `planners-note`、`planners-methods`、`sparkling`、`storytelling`、`slide-copy` 在跑上方产线时也会自然协同）：
 
 | 工具 | 什么时候拉它出来 |
 |---|---|
 | [`planners-note`](https://github.com/thePlannerIvan/planners-note) | 想在所见即所得的纯净 Markdown 编辑器里与 AI 协作改稿——红绿点选式建议、淡黄存疑标记、磁盘 100% 纯净无锚点 |
+| [`planners-methods`](https://github.com/thePlannerIvan/planners-methods) | 想把历史项目与一线复盘沉淀成私有工作方法图谱（引擎与私有知识包分离、5 种子页型、人类权威锁与离线阅读页），写方案时自动召回方法与误用红线 |
 | [`sparkling`](https://github.com/thePlannerIvan/sparkling) | 带着材料讨论业务卡点、需要用证据对撞打破旧判断，收敛成一页纸结论时 |
 | [`storytelling`](https://github.com/thePlannerIvan/storytelling) | 写出来的方案或文章全是干巴巴的事实罗列，需要注入认知引力与推进动量时 |
 | [`slide-copy`](https://github.com/thePlannerIvan/slide-copy) | PPT 总是写成大段散文，需要写出标题即判断、结构高密度上屏文案时 |
@@ -141,3 +143,4 @@ AI 看起来像程序员的专属领域。工程师早已在用 Agent 和工作�
 
 - **Works everywhere out of the box**: Designed for Claude Code, Codex, Antigravity, and Cursor (with built-in local browser review workbenches), plus native sidebar integration for DeepSeek Harness (DSH) users via `planners-form` and `dsh-review-dock`.
 - **Two flagship upgrades**: `planners-ppt-hell` (250★) has evolved in-place into [`planners-board`](https://github.com/thePlannerIvan/planners-board) (programmable SVG business canvas + `elkjs`/`Vega-Lite` slots + PPTX/PDF export), and [`planners-note`](https://github.com/thePlannerIvan/planners-note) is now open-source as a clean, anchor-free WYSIWYG Markdown co-creation editor.
+- **Open-source working-method engine**: [`planners-methods`](https://github.com/thePlannerIvan/planners-methods) separates the public Karpathy LLM Wiki + Google OKF engine from your private Markdown Knowledge Bundle, turning past projects into an evolving methodology graph with Authority Lock and an offline HTML viewer.
