@@ -4,7 +4,7 @@
 
 <p align="center">
   <a href="https://demyth.info/skills/" title="观看 Planner's Desk 1080p 有声全景发布片与全部 16 个 Skill 交互演示">
-    <img src="https://demyth.info/skills/media/suite-anthem-preview-v1.webp" alt="Planner's Desk 全景概念发布片动态预览" width="100%" />
+    <img src="https://demyth.info/skills/media/suite-anthem-preview-v1.webp?v=2" alt="Planner's Desk 全景概念发布片动态预览" width="100%" />
   </a>
 </p>
 
