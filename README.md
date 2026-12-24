@@ -1,4 +1,4 @@
-# Planner's Desk
+# <img src="assets/planners-desk.svg" width="32" height="32" alt="" /> Planner's Desk
 
 > **Marketing Rebuilt with AI — 面向品牌策略师、营销从业者与内容创作者的开源 AI Agent Skill 套件。**
 
